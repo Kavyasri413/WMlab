@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="style1.css">
+    <title>My Introduction</title>
+</head>
+
+<body>
+
+    <div class="box">
+        <h1>My Details</h1>
+
+        <h2>Name: Kavya Sri</h2>
+        <h2>Roll No: 2626500413</h2>
+        <h2>College: Mahatma Gandhi Institute of Technology</h2>
+        <h2>Section: ECE-2</h2>
+    </div>
+
+</body>
+</html>
