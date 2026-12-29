@@ -1,0 +1,230 @@
+
+/* General Styling */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F5F4EF;
+    color: #222;
+}
+
+/* Header */
+
+.header {
+    background-color: #252B1C;
+    color: white;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    text-align: center;
+}
+
+.header img {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.header h1 {
+    margin: 5px;
+    font-size: 32px;
+}
+
+.header p {
+    margin: 5px;
+}
+
+/* Navigation */
+
+.nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    background-color: #527D50;
+    padding: 17px;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav a:hover {
+    color: #FFE5A0;
+}
+
+/* Main Layout */
+
+.main-layout {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    gap: 20px;
+    padding: 25px;
+}
+
+/* Sidebar */
+
+.sidebar {
+    background-color: #EFE6D8;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #C76954;
+}
+
+.sidebar h2 {
+    color: #527D50;
+}
+
+/* Content */
+
+.content {
+    background-color: #E3EDE0;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #527D50;
+    line-height: 1.6;
+}
+
+/* Cards */
+
+.cards {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid #C76954;
+    padding: 15px;
+    border-radius: 10px;
+    flex: 1;
+    min-width: 140px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+.card h3 {
+    color: #527D50;
+}
+
+/* Information Sections */
+
+.info {
+    display: flex;
+    gap: 20px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.info div {
+    flex: 1;
+    min-width: 150px;
+    background-color: #EFE6D8;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* Footer */
+
+.footer {
+    text-align: center;
+    background-color: #252B1C;
+    color: white;
+    padding: 25px;
+    margin-top: 20px;
+}
+
+/* Contact Form */
+
+form {
+    max-width: 400px;
+    margin: auto;
+}
+
+input, textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 5px;
+    font-family: Arial;
+}
+
+textarea {
+    height: 90px;
+    resize: vertical;
+}
+
+button {
+    background-color: #84B37A;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    margin: 10px 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #527D50;
+}
+
+#output {
+    background-color: #EFE6D8;
+    color: #222;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 15px auto;
+    max-width: 400px;
+    overflow-wrap: anywhere;
+}
+
+/* Copyright */
+
+.copyright {
+    border-top: 1px solid #777;
+    padding-top: 15px;
+    margin-top: 25px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 650px) {
+
+    .main-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .header h1 {
+        font-size: 24px;
+    }
+
+    .nav {
+        gap: 15px;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+}
