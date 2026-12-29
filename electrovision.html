@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ElectroVision | Electronics</title>
+    <link rel="stylesheet" href="week4.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header" id="home">
+        <img src="image.jpg" alt="Company Logo">
+        <div>
+            <h1>ElectroVision</h1>
+            <p>Innovating Today, Empowering Tomorrow</p>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#services">Services</a>
+        <a href="#products">Products</a>
+        <a href="#suppliers">Suppliers</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Main Layout -->
+    <main class="main-layout">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2>Our Vision</h2>
+            <p>
+                To create a smarter and better future
+                through innovative electronic technology.
+            </p>
+
+            <hr>
+
+            <h2>Our Mission</h2>
+            <p>
+                Delivering reliable, efficient and
+                innovative electronic solutions.
+            </p>
+        </aside>
+
+        <!-- Main Content -->
+        <section class="content" id="about">
+
+            <h2>Welcome to ElectroVision</h2>
+
+            <p>
+                ElectroVision is dedicated to developing
+                modern electronic solutions that improve
+                everyday life. We focus on technology,
+                creativity and continuous improvement.
+            </p>
+
+            <h2 id="services">Our Core Values</h2>
+
+            <!-- Cards -->
+            <div class="cards">
+
+                <div class="card">
+                    <img src="innovation.jpg" alt="Innovation">
+                    <h3>Innovation</h3>
+                    <p>Creating new ideas and smart technologies.</p>
+                </div>
+
+                <div class="card">
+                    <img src="improvement.jpg" alt="Improvement">
+                    <h3>Improvement</h3>
+                    <p>Making our products better every day.</p>
+                </div>
+
+                <div class="card">
+                    <img src="future.jpg" alt="Future">
+                    <h3>Future</h3>
+                    <p>Building a smarter technological world.</p>
+                </div>
+
+            </div>
+
+            <!-- Products and Suppliers -->
+            <div class="info">
+                <div id="products">
+                    <h2>Our Products</h2>
+                    <p>Electronic components, smart devices and modern solutions.</p>
+                </div>
+
+                <div id="suppliers">
+                    <h2>Our Suppliers</h2>
+                    <p>Working with trusted suppliers to maintain quality.</p>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+
+        <h2>Contact Us</h2>
+        <p>We would love to hear from you!</p>
+
+        <form onsubmit="showDetails(event)">
+
+            <input type="text" id="name"
+                   placeholder="Enter your name" required>
+
+            <input type="email" id="email"
+                   placeholder="Enter your email" required>
+
+            <textarea id="message"
+                      placeholder="Enter your message"
+                      required></textarea>
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+        <button onclick="toggleDetails()">
+            Show / Hide Details
+        </button>
+
+        <div id="output" style="display:none;"></div>
+
+        <p class="copyright">
+            &copy; 2026 ElectroVision | All Rights Reserved
+        </p>
+
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+
+        function showDetails(event) {
+
+            event.preventDefault();
+
+            let name = document.getElementById("name").value;
+            let email = document.getElementById("email").value;
+            let message = document.getElementById("message").value;
+
+            let output = document.getElementById("output");
+
+            output.innerHTML = "";
+
+            let heading = document.createElement("h3");
+            heading.textContent = "Submitted Details";
+
+            let details = document.createElement("p");
+
+            details.textContent =
+                "Name: " + name +
+                " | Email: " + email +
+                " | Message: " + message;
+
+            output.appendChild(heading);
+            output.appendChild(details);
+
+            output.style.display = "block";
+        }
+
+        function toggleDetails() {
+
+            let x = document.getElementById("output");
+
+            if (getComputedStyle(x).display === "none") {
+                x.style.display = "block";
+            }
+            else {
+                x.style.display = "none";
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>
