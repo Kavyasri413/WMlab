@@ -2,184 +2,181 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>ElectroVision | Electronics</title>
-    <link rel="stylesheet" href="week4.css">
+<title>ElectroVision | Electronics</title>
+<link rel="stylesheet" href="week4.css">
 </head>
 
 <body>
 
-    <!-- Header -->
-    <header class="header" id="home">
-        <img src="image.jpg" alt="Company Logo">
-        <div>
-            <h1>ElectroVision</h1>
-            <p>Innovating Today, Empowering Tomorrow</p>
-        </div>
-    </header>
+<!-- Header -->
+<header class="header" id="home">
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=100" alt="Logo">
+<div>
+<h1>ElectroVision</h1>
+<p>Smart Electronics for Everyday Life</p>
+</div>
+</header>
 
-    <!-- Navigation -->
-    <nav class="nav">
-        <a href="#home">Home</a>
-        <a href="#about">About Us</a>
-        <a href="#services">Services</a>
-        <a href="#products">Products</a>
-        <a href="#suppliers">Suppliers</a>
-        <a href="#contact">Contact</a>
-    </nav>
+<!-- Navigation -->
+<nav class="nav">
+<a href="#home">Home</a>
+<a href="#about">About Us</a>
+<a href="#services">Services</a>
+<a href="#products">Products</a>
+<a href="#suppliers">Suppliers</a>
+<a href="#contact">Contact</a>
+</nav>
 
-    <!-- Main Layout -->
-    <main class="main-layout">
+<!-- Main Layout -->
+<main class="main">
 
-        <!-- Sidebar -->
-        <aside class="sidebar">
-            <h2>Our Vision</h2>
-            <p>
-                To create a smarter and better future
-                through innovative electronic technology.
-            </p>
+<aside class="sidebar">
+<h2>Our Vision</h2>
+<p>To make technology useful and affordable for everyone.</p>
+<hr>
+<h2>Our Mission</h2>
+<p>Providing quality electronic products and services.</p>
+<hr>
+<h2>Why Choose Us?</h2>
+<p>Affordable prices and useful electronic gadgets.</p>
+</aside>
 
-            <hr>
+<section class="content" id="about">
 
-            <h2>Our Mission</h2>
-            <p>
-                Delivering reliable, efficient and
-                innovative electronic solutions.
-            </p>
-        </aside>
+<h2>Welcome to ElectroVision</h2>
+<p>Explore useful electronic products for students and everyday life.</p>
 
-        <!-- Main Content -->
-        <section class="content" id="about">
+<h2 id="services">Our Services</h2>
 
-            <h2>Welcome to ElectroVision</h2>
+<div class="services">
+<div>Product Sales</div>
+<div>Customer Support</div>
+<div>Order Requests</div>
+</div>
 
-            <p>
-                ElectroVision is dedicated to developing
-                modern electronic solutions that improve
-                everyday life. We focus on technology,
-                creativity and continuous improvement.
-            </p>
+<h2 id="products">Our Products</h2>
 
-            <h2 id="services">Our Core Values</h2>
+<div class="cards">
 
-            <!-- Cards -->
-            <div class="cards">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=400" alt="USB Cable">
+<h3>USB Cable</h3>
+<p>Price: ₹149</p>
+<button onclick="add(149)">Add to Cart</button>
+</div>
 
-                <div class="card">
-                    <img src="innovation.jpg" alt="Innovation">
-                    <h3>Innovation</h3>
-                    <p>Creating new ideas and smart technologies.</p>
-                </div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=400" alt="LED Light">
+<h3>LED Light</h3>
+<p>Price: ₹199</p>
+<button onclick="add(199)">Add to Cart</button>
+</div>
 
-                <div class="card">
-                    <img src="improvement.jpg" alt="Improvement">
-                    <h3>Improvement</h3>
-                    <p>Making our products better every day.</p>
-                </div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400" alt="Speaker">
+<h3>Mini Speaker</h3>
+<p>Price: ₹499</p>
+<button onclick="add(499)">Add to Cart</button>
+</div>
 
-                <div class="card">
-                    <img src="future.jpg" alt="Future">
-                    <h3>Future</h3>
-                    <p>Building a smarter technological world.</p>
-                </div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=400" alt="Mouse">
+<h3>USB Mouse</h3>
+<p>Price: ₹249</p>
+<button onclick="add(249)">Add to Cart</button>
+</div>
 
-            </div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400" alt="Multimeter">
+<h3>Multimeter</h3>
+<p>Price: ₹399</p>
+<button onclick="add(399)">Add to Cart</button>
+</div>
 
-            <!-- Products and Suppliers -->
-            <div class="info">
-                <div id="products">
-                    <h2>Our Products</h2>
-                    <p>Electronic components, smart devices and modern solutions.</p>
-                </div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=400" alt="Electronics Kit">
+<h3>Electronics Kit</h3>
+<p>Price: ₹299</p>
+<button onclick="add(299)">Add to Cart</button>
+</div>
 
-                <div id="suppliers">
-                    <h2>Our Suppliers</h2>
-                    <p>Working with trusted suppliers to maintain quality.</p>
-                </div>
-            </div>
+</div>
 
-        </section>
+<!-- Shopping Cart -->
+<h2>Shopping Cart</h2>
+<div class="cart">
+<p id="cart">Items: 0 | Total: ₹0</p>
+<button onclick="order()">Place Order</button>
+<button onclick="clearCart()">Clear Cart</button>
+</div>
 
-    </main>
+<!-- Suppliers -->
+<div id="suppliers">
+<h2>Our Suppliers</h2>
+<p>We work with trusted suppliers to provide quality electronic products.</p>
+</div>
 
-    <!-- Footer -->
-    <footer class="footer" id="contact">
+</section>
+</main>
 
-        <h2>Contact Us</h2>
-        <p>We would love to hear from you!</p>
+<!-- Contact -->
+<footer class="footer" id="contact">
+<h2>Contact Us</h2>
+<p>We would love to hear from you!</p>
 
-        <form onsubmit="showDetails(event)">
+<form onsubmit="contact(event)">
+<input type="text" id="name" placeholder="Your Name" required>
+<input type="email" id="email" placeholder="Your Email" required>
+<textarea id="message" placeholder="Your Message" required></textarea>
+<button type="submit">Submit</button>
+</form>
 
-            <input type="text" id="name"
-                   placeholder="Enter your name" required>
+<p id="result"></p>
+<p class="copyright">© 2026 ElectroVision | All Rights Reserved</p>
+</footer>
 
-            <input type="email" id="email"
-                   placeholder="Enter your email" required>
+<!-- JavaScript -->
+<script>
 
-            <textarea id="message"
-                      placeholder="Enter your message"
-                      required></textarea>
+let count=0;
+let total=0;
 
-            <button type="submit">Submit</button>
+function add(price){
+count++;
+total+=price;
 
-        </form>
+document.getElementById("cart").innerText=
+"Items: "+count+" | Total: ₹"+total;
+}
 
-        <button onclick="toggleDetails()">
-            Show / Hide Details
-        </button>
+function clearCart(){
+count=0;
+total=0;
 
-        <div id="output" style="display:none;"></div>
+document.getElementById("cart").innerText=
+"Items: 0 | Total: ₹0";
+}
 
-        <p class="copyright">
-            &copy; 2026 ElectroVision | All Rights Reserved
-        </p>
+function order(){
+if(count==0){
+alert("Your cart is empty!");
+}
+else{
+alert("Order request submitted! Total: ₹"+total);
+clearCart();
+}
+}
 
-    </footer>
+function contact(e){
+e.preventDefault();
 
-    <!-- JavaScript -->
-    <script>
+let name=document.getElementById("name").value;
 
-        function showDetails(event) {
+document.getElementById("result").innerText=
+"Thank you "+name+"! Your message is submitted.";
+}
 
-            event.preventDefault();
-
-            let name = document.getElementById("name").value;
-            let email = document.getElementById("email").value;
-            let message = document.getElementById("message").value;
-
-            let output = document.getElementById("output");
-
-            output.innerHTML = "";
-
-            let heading = document.createElement("h3");
-            heading.textContent = "Submitted Details";
-
-            let details = document.createElement("p");
-
-            details.textContent =
-                "Name: " + name +
-                " | Email: " + email +
-                " | Message: " + message;
-
-            output.appendChild(heading);
-            output.appendChild(details);
-
-            output.style.display = "block";
-        }
-
-        function toggleDetails() {
-
-            let x = document.getElementById("output");
-
-            if (getComputedStyle(x).display === "none") {
-                x.style.display = "block";
-            }
-            else {
-                x.style.display = "none";
-            }
-
-        }
-
-    </script>
+</script>
 
 </body>
 </html>
